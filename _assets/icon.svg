@@ -1,0 +1,37 @@
+<!--
+  File: sendgrid_mailer/_assets/icon.svg
+  Purpose: Represent email sending service (envelope + cloud/arrow for cloud email service)
+  Design: Rounded square with envelope and cloud/arrow elements, generic email service icon
+  Note: Generic design to avoid SendGrid trademark infringement
+-->
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="40" height="40" rx="8" fill="url(#bg)"/>
+
+  <!-- Envelope -->
+  <g transform="translate(8, 12)">
+    <!-- Envelope body -->
+    <rect x="2" y="6" width="20" height="12" rx="1.5" fill="white" opacity="0.95"/>
+    <!-- Envelope flap -->
+    <path d="M2 6 L12 12 L22 6" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <!-- Envelope bottom -->
+    <path d="M2 18 L12 12 L22 18" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.8"/>
+  </g>
+
+  <!-- Cloud/Arrow element (representing cloud email service) -->
+  <g transform="translate(22, 8)">
+    <!-- Small cloud shape -->
+    <path d="M6 4 C4.5 4 3.5 5 3.5 6.5 C2.5 6.5 1.5 7.5 1.5 9 C1.5 10.5 2.5 11.5 4 11.5 C4.5 11.5 5 11.3 5.5 11" 
+          stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.9"/>
+    <!-- Arrow pointing right (representing sending) -->
+    <path d="M7 7.5 L10 7.5 M9 6 L10 7.5 L9 9" 
+          stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.9"/>
+  </g>
+</svg>
